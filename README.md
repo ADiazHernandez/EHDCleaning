@@ -34,8 +34,6 @@ This project focuses on creating a professional online presence for a commercial
 
 ## Development Experience
 
-Through this project, I gained hands-on experience developing and deploying a website for a real-world business. I focused on creating an intuitive user experience, organizing commercial service information, and implementing features such as bilingual support and theme switching.
+Through this project, I gained hands-on experience designing, customizing, testing, and deploying a website for a real-world business. My focus was on creating an intuitive user experience, organizing commercial service information, and incorporating features such as bilingual support and theme switching.
 
-This project also helped me better understand website maintenance, debugging, and adapting a website to meet business requirements.
-
-AI-assisted development tools were used throughout portions of the development process.
+This project was developed with significant AI assistance, allowing me to explore web development technologies while gaining practical experience in debugging, website maintenance, deployment, and translating business requirements into a functional website.
